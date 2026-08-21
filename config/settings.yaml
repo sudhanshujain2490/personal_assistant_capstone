@@ -1,0 +1,38 @@
+# ==============================================================================
+# Personal Assistant System Configuration
+# ==============================================================================
+
+llm:
+  # Active provider choice: "openai" or "openrouter"
+  provider: "openrouter" 
+  
+  # Configuration when provider is "openrouter"
+  openrouter:
+    base_url: "https://openrouter.ai/api/v1"
+    model: "google/gemma-2-9b-it:free"
+    
+  # Configuration when provider is "openai"
+  openai:
+    base_url: "https://api.openai.com/v1"
+    model: "gpt-4o-mini"
+    
+  temperature: 0.2
+  max_tokens: 1024
+
+tree_of_thought:
+  branching_factor: 3      # Number of candidate branches per step (b=3)
+  beam_width: 2            # Top paths kept during search (k=2)
+  max_depth: 3             # Maximum search depth (d_max=3)
+  prune_threshold: 0.50    # Minimum score required to avoid pruning
+
+vector_db:
+  persist_directory: "data/chromadb"
+  embedding_model: "all-MiniLM-L6-v2"
+  collections:
+    notes: "user_personal_notes"
+    knowledge_base: "document_knowledge"
+
+harness:
+  max_system_steps: 6      # Hard loop guardrail against infinite execution
+  step_timeout_seconds: 30 # Timeout limit per tool execution
+  debug_mode: true

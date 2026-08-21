@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+venv.bak/
+
+# VS Code
+.vscode/
+
+# Pyenv
+.python-version
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Data directories
+data/
+
+# Chroma DB workspace
+data/chromadb/
+
+# macOS
+.DS_Store
