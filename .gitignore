@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .Python
 env/
+.env/
 venv/
 ENV/
 build/
@@ -24,6 +25,9 @@ venv.bak/
 # Logs and databases
 *.log
 *.sqlite3
+
+# Environment file
+.env
 
 # Byte-compiled / optimized / DLL files
 *.pyc
